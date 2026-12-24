@@ -21,3 +21,24 @@ blake3 = "1"
 
 [dev-dependencies]
 rand = "0.10"
+
+[package.metadata.deb]
+maintainer = "Ilya Bylich"
+extended-description = ""
+assets = [
+    [
+        "target/release/tray-mon",
+        "usr/bin/tray-mon",
+        "755",
+    ],
+    [
+        "systemd/tray-mon.service",
+        "usr/lib/systemd/user/tray-mon.service",
+        "644",
+    ],
+    [
+        "systemd/tray-mon.socket",
+        "usr/lib/systemd/user/tray-mon.socket",
+        "644",
+    ],
+]
